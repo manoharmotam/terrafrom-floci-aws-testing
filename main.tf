@@ -1,0 +1,8 @@
+resource "aws_s3_bucket" "test" {
+	bucket = "test-bucket"
+
+	tags = {
+		Name = "test-bucket"
+		Env = "Dev"
+	}
+}
